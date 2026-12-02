@@ -1,0 +1,38 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C5_2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C_BTST1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C_OUT1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C_SYS1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C_VBUS1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J1:Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical'.
+Info: Processing symbol 'J2:Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal'.
+Info: Processing symbol 'J3:Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal'.
+Info: Processing symbol 'J4:Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical'.
+Info: Processing symbol 'L1:Inductor_SMD:L_Bourns-SRN4018'.
+Info: Processing symbol 'L2:Inductor_SMD:L_Bourns-SRN4018'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'TH1:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'U1:Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical'.
+Info: Processing symbol 'U2:RF_GPS:ublox_SAM-M8Q'.
+Info: Processing symbol 'U3:Connector_PinHeader_2.54mm:PinHeader_2x16_P2.54mm_Vertical'.
+Info: Processing symbol 'U4:RF_Module:HOPERF_RFM9XW_SMD'.
+Info: Processing symbol 'U5:Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm'.
+Info: Processing symbol 'U6:Package_DFN_QFN:Texas_RWU0007A_VQFN-7_2x2mm_P0.5mm'.
+Info: Processing symbol 'U8:Package_TO_SOT_SMD:SOT-23-5'.
+Info: Processing symbol 'U9:Package_TO_SOT_SMD:SOT-23-5'.
+Reconnected U3 pin 16 from Net-(U3-VDDC) to Net-(U3-VDD).
+Changed U8 value from AP2112K-1.2 to AP2112K-2.8.
+Changed U9 value from AP2112K-2.8 to AP2112K-1.2.
+
+
+Info: Total warnings: 0, errors: 0.

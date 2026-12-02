@@ -1,0 +1,13 @@
+.history/
+*.lck
+_restore_backup*/
+*-backups/
+*.bak
+fp-info-cache
+*.kicad_prl
+/*.gbr
+/*.gbrjob
+/*.drl
+/*.zip
+.DS_Store
+__MACOSX/

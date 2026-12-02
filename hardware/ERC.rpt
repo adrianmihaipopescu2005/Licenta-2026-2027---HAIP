@@ -1,0 +1,24 @@
+ERC report (2026-08-18T14:06:43, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(3350 mils, 1650 mils): Symbol J1 Pin 2 [5V, Power output, Line]
+    @(3250 mils, 6600 mils): Symbol U6 Pin 3 [VOUT, Power output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(6450 mils, 3550 mils): Symbol U3 Pin 12 [SPI_MISO, Output, Line]
+    @(10000 mils, 3550 mils): Symbol U4 Pin 2 [MISO, Output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(7700 mils, 2000 mils): Symbol U1 Pin 5 [SDO, Bidirectional, Line]
+    @(2050 mils, 3650 mils): Symbol J1 Pin 6 [GND, Power output, Line]
+
+ ** ERC messages: 3  Errors 2  Warnings 1
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
