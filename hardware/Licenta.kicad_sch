@@ -5167,7 +5167,7 @@
 		)
 		(uuid "8058c80e-9f95-4303-839f-6644410954da")
 	)
-	(text "HAIP V1.1"
+	(text "HAIP V1.2"
 		(exclude_from_sim no)
 		(at 267.462 173.99 0)
 		(effects
@@ -5206,12 +5206,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1661dfad-3b01-415b-8ffa-cc793ac8debf")
-	)
-	(junction
-		(at 245.11 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c1e7bdf-23fc-4fe8-8b39-2a848a2e9a41")
 	)
 	(junction
 		(at 114.3 57.15)
@@ -5404,12 +5398,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c508e9da-840b-447d-ae1b-f6729fc6e5fc")
-	)
-	(junction
-		(at 72.39 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d02d5424-2d5f-4f19-af7e-7845285e1ee6")
 	)
 	(junction
 		(at 67.31 152.4)
@@ -5641,16 +5629,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 173.99) (xy 72.39 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0314c1d9-f308-48f0-888f-699fc77d3641")
-	)
-	(wire
-		(pts
 			(xy 247.65 59.69) (xy 280.67 59.69)
 		)
 		(stroke
@@ -5841,7 +5819,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 91.44) (xy 245.11 91.44)
+			(xy 15.24 91.44) (xy 243.84 91.44)
 		)
 		(stroke
 			(width 0)
@@ -6148,6 +6126,16 @@
 			(type default)
 		)
 		(uuid "43083ff3-b0be-4517-977c-f9e5ebeaf273")
+	)
+	(wire
+		(pts
+			(xy 243.84 90.17) (xy 243.84 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "482a35ff-7a5f-4fab-853f-681adad7554c")
 	)
 	(wire
 		(pts
@@ -6681,6 +6669,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 90.17) (xy 243.84 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87d751f1-f230-4e58-9d7f-f3ebe026981d")
+	)
+	(wire
+		(pts
 			(xy 114.3 163.83) (xy 114.3 57.15)
 		)
 		(stroke
@@ -6718,16 +6716,6 @@
 			(type default)
 		)
 		(uuid "8cd55332-310f-47e8-ac74-f901e39806f1")
-	)
-	(wire
-		(pts
-			(xy 245.11 90.17) (xy 246.38 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d4f0876-09ca-4f8c-81d1-f52b6dd3bae8")
 	)
 	(wire
 		(pts
@@ -7271,16 +7259,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 91.44) (xy 245.11 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfb65835-ad02-499a-9d68-3d6b5740878e")
-	)
-	(wire
-		(pts
 			(xy 114.3 57.15) (xy 146.05 57.15)
 		)
 		(stroke
@@ -7328,16 +7306,6 @@
 			(type default)
 		)
 		(uuid "e546f319-1d68-45e7-9c0c-b7086ea4f06c")
-	)
-	(wire
-		(pts
-			(xy 245.11 91.44) (xy 246.38 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9e0713e-a137-4ccb-89ab-aa13861cbbcc")
 	)
 	(wire
 		(pts
@@ -9645,7 +9613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f1ba67c-6b01-4c6a-ab79-17dcb704514b")
-		(property "Reference" "C_BAT"
+		(property "Reference" "C_BAT1"
 			(at 162.5537 186.436 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9707,7 +9675,7 @@
 		(instances
 			(project "Licenta"
 				(path "/1822610f-67fe-483f-b10e-06bd94a58513"
-					(reference "C_BAT")
+					(reference "C_BAT1")
 					(unit 1)
 				)
 			)
