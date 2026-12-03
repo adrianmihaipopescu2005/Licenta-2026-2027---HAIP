@@ -5132,7 +5132,7 @@
 	)
 	(text "5V BOOST"
 		(exclude_from_sim no)
-		(at 94.996 155.448 0)
+		(at 94.996 155.194 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5252,10 +5252,16 @@
 		(uuid "2b25a447-333c-4c52-87a7-b70acb51e74c")
 	)
 	(junction
-		(at 99.06 167.64)
+		(at 99.06 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42f800f3-b071-4bb4-9e91-5c3434f3f9b9")
+		(uuid "363f354d-be14-4ba1-af96-e29cfdafdeb3")
+	)
+	(junction
+		(at 67.31 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44f6cdcd-ab5d-469d-8736-ed5a22bbc0cd")
 	)
 	(junction
 		(at 36.83 173.99)
@@ -5651,6 +5657,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 156.21) (xy 67.31 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "094b87b2-6fc1-4dc8-8ab7-77aa937d92d5")
+	)
+	(wire
+		(pts
 			(xy 266.7 102.87) (xy 264.16 102.87)
 		)
 		(stroke
@@ -5698,6 +5714,16 @@
 			(type default)
 		)
 		(uuid "17bd5642-02fc-47bf-a9cc-d16fba10aaaf")
+	)
+	(wire
+		(pts
+			(xy 99.06 156.21) (xy 99.06 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18c96af0-270f-4539-874d-65d50861a443")
 	)
 	(wire
 		(pts
@@ -6111,7 +6137,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 147.32) (xy 67.31 160.02)
+			(xy 67.31 147.32) (xy 67.31 156.21)
 		)
 		(stroke
 			(width 0)
@@ -6728,6 +6754,16 @@
 			(type default)
 		)
 		(uuid "cddc03bb-d844-4479-81af-28a9eb24f79f")
+	)
+	(wire
+		(pts
+			(xy 67.31 156.21) (xy 99.06 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb17dd4-ec1e-4616-82bf-af432d75c245")
 	)
 	(wire
 		(pts
@@ -8413,7 +8449,7 @@
 		(dnp no)
 		(uuid "41e42dca-1ec2-469f-9dfa-c341f5293043")
 		(property "Reference" "L2"
-			(at 88.9 156.972 90)
+			(at 88.9 158.496 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8423,7 +8459,7 @@
 			)
 		)
 		(property "Value" "1"
-			(at 88.9 158.496 90)
+			(at 90.932 158.496 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8629,83 +8665,6 @@
 			(project "Licenta"
 				(path "/1822610f-67fe-483f-b10e-06bd94a58513"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 99.06 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "52e53d48-e953-4164-a824-523acc3620e5")
-		(property "Reference" "#PWR016"
-			(at 99.06 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 98.298 171.196 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6fe99d2-f20d-4cea-979d-0b6988733e60")
-		)
-		(instances
-			(project "Licenta"
-				(path "/1822610f-67fe-483f-b10e-06bd94a58513"
-					(reference "#PWR016")
 					(unit 1)
 				)
 			)
