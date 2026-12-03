@@ -695,7 +695,7 @@
         "uuid": "1822610f-67fe-483f-b10e-06bd94a58513"
       }
     ],
-    "used_designators": "#FLG1-3,C_VBUS1-2,TH1,C_BTST1,R1-7,Y1,C_OUT1-3,#PWR1-33,Q1-2,U1-10,C1-7,RT2,L1-2,C_SYS1,J1-5",
+    "used_designators": "#FLG1-3,C_VBUS1-2,TH1,C_BTST1,R1-7,Y1,C_OUT1-3,#PWR1-34,Q1-2,U1-10,C1-7,RT2,L1-2,C_SYS1,J1-6",
     "variants": []
   },
   "sheets": [
