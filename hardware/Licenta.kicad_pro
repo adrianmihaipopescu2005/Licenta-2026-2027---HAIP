@@ -287,7 +287,7 @@
         ""
       ],
       [
-        "pin_to_pin|1955800|508000|70490e5d-0494-458e-8fde-552fe4e25f67|9fd4c5a6-2fae-46a1-88ac-8efd0023c6af|/1822610f-67fe-483f-b10e-06bd94a58513|/1822610f-67fe-483f-b10e-06bd94a58513|/1822610f-67fe-483f-b10e-06bd94a58513",
+        "pin_to_pin|1955800|520700|70490e5d-0494-458e-8fde-552fe4e25f67|9fd4c5a6-2fae-46a1-88ac-8efd0023c6af|/1822610f-67fe-483f-b10e-06bd94a58513|/1822610f-67fe-483f-b10e-06bd94a58513|/1822610f-67fe-483f-b10e-06bd94a58513",
         ""
       ],
       [
@@ -695,7 +695,7 @@
         "uuid": "1822610f-67fe-483f-b10e-06bd94a58513"
       }
     ],
-    "used_designators": "#FLG1-3,C_VBUS1-2,TH1,C_BTST1,R1-7,Y1,C_OUT1-3,#PWR1-34,Q1-2,U1-10,C1-7,RT2,L1-2,C_SYS1,J1-6",
+    "used_designators": "#FLG1-3,C_VBUS1-2,TH1,C_BTST1,R1-7,Y1,C_OUT1-3,#PWR1-39,Q1-2,U1-10,C1-7,RT2,L1-2,C_SYS1,J1-8",
     "variants": []
   },
   "sheets": [
