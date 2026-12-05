@@ -591,7 +591,7 @@
         "via_drill": 0.4
       },
       {
-        "clearance": 0.2,
+        "clearance": 0.23,
         "name": "RF",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,

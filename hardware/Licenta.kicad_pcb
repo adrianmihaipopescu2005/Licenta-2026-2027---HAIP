@@ -10334,6 +10334,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "d85b026c-d23a-4570-9046-a98951ea30b5")
 		(at 51.16 116.66)
