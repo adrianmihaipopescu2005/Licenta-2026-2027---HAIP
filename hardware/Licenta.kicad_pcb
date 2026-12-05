@@ -4056,7 +4056,7 @@
 	(footprint "Inductor_SMD:L_Bourns-SRN4018"
 		(layer "F.Cu")
 		(uuid "38b0a1ef-d753-49f1-a694-39b409ef8ff9")
-		(at 73.75 97.5 90)
+		(at 73.75 97.15 90)
 		(descr "Bourns SRN4018 series SMD inductor, https://www.bourns.com/docs/Product-Datasheets/SRN4018.pdf")
 		(tags "Bourns SRN4018 SMD inductor")
 		(property "Reference" "L1"
