@@ -137,7 +137,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "0091d9ab-2757-4d0e-a055-27c4f57b06bd")
-		(at 91.55 78.4)
+		(at 91.3 78.4)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C1"
@@ -2293,7 +2293,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "190c1b1a-4b9d-4b86-a8a9-07c7af34ac8b")
-		(at 91.6 84.9)
+		(at 91.35 84.9)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C3"
@@ -4056,7 +4056,7 @@
 	(footprint "Inductor_SMD:L_Bourns-SRN4018"
 		(layer "F.Cu")
 		(uuid "38b0a1ef-d753-49f1-a694-39b409ef8ff9")
-		(at 73.8 97.55 90)
+		(at 73.75 97.5 90)
 		(descr "Bourns SRN4018 series SMD inductor, https://www.bourns.com/docs/Product-Datasheets/SRN4018.pdf")
 		(tags "Bourns SRN4018 SMD inductor")
 		(property "Reference" "L1"
@@ -5182,11 +5182,11 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "465968d1-efbf-46bd-93bb-274f51598150")
-		(at 100.965 74.3775 -90)
+		(at 100.75 75.1)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0 -1.65 90)
+			(at 0 -1.65 0)
 			(layer "F.SilkS")
 			(uuid "e321571d-6570-4954-9e43-220514427c79")
 			(effects
@@ -5197,7 +5197,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 0 1.65 90)
+			(at -0.25 1.65 0)
 			(layer "F.Fab")
 			(uuid "e03b92ba-ad09-4251-aab2-9e44665e70a9")
 			(effects
@@ -5208,7 +5208,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f1644989-a086-4b73-b18c-2feb1892d08c")
@@ -5219,7 +5219,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7f0bd5c0-7393-48fe-b920-9f6f293429ce")
@@ -5230,7 +5230,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6d3233c8-1407-44c6-bb73-fda370e01eff")
@@ -5254,16 +5254,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.227064 0.735)
-			(end 0.227064 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "87cf1132-2feb-4370-bd34-b3405153c5ca")
-		)
-		(fp_line
 			(start -0.227064 -0.735)
 			(end 0.227064 -0.735)
 			(stroke
@@ -5272,6 +5262,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "193a0b07-e8fc-43b8-b77d-6b13505580a3")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "87cf1132-2feb-4370-bd34-b3405153c5ca")
 		)
 		(fp_rect
 			(start -1.68 -0.95)
@@ -5296,7 +5296,7 @@
 			(uuid "5960ed9b-e550-4378-aa30-401216753a84")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "2c74374a-34eb-43b4-ac62-b0a50edfab37")
 			(effects
@@ -5307,7 +5307,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0 270)
+			(at -0.9125 0)
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
@@ -5316,7 +5316,7 @@
 			(uuid "1aa27b9a-6a70-4463-a71f-76433163b4cc")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0 270)
+			(at 0.9125 0)
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
@@ -5340,11 +5340,11 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "48a421ac-82f0-430a-863c-953f93eea957")
-		(at 99.4 65.275 -90)
+		(at 97.8 64 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 7.875 -1 0)
+			(at 2.25 0.05 0)
 			(layer "F.SilkS")
 			(uuid "c84457ba-91f6-4be7-b26b-8d90b32fc6f7")
 			(effects
@@ -5498,7 +5498,7 @@
 	(footprint "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 		(layer "F.Cu")
 		(uuid "49ff5d91-2d43-45a4-a7a4-e8990ad982b2")
-		(at 99.45 69.525)
+		(at 99.45 71.05)
 		(descr "Hirose U.FL Coaxial (https://www.hirose.com/en/product/document?clcode=CL0331-0472-2-01&productname=U.FL-R-SMT-1(01)&series=U.FL&documenttype=2DDrawing&lang=en&documentid=0000940668)")
 		(tags "Hirose U.FL Coaxial")
 		(property "Reference" "J4"
@@ -5864,7 +5864,7 @@
 			)
 			(polygon
 				(pts
-					(xy 100.55 68.575) (xy 98.46 68.575) (xy 98.46 70.475) (xy 100.55 70.475)
+					(xy 100.55 70.1) (xy 98.46 70.1) (xy 98.46 72) (xy 100.55 72)
 				)
 			)
 		)
@@ -6674,7 +6674,7 @@
 	(footprint "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "80e41c91-a6f4-417a-b03a-e311a8d6c95f")
-		(at 95.85 78.4)
+		(at 95.6 78.4)
 		(descr "JST PH series connector, B4B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J6"
@@ -7564,7 +7564,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "915b0c63-2b18-4c3d-b4a4-f4853d738e92")
-		(at 91.6 91.55)
+		(at 91.35 91.55)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C6"
@@ -7997,7 +7997,7 @@
 	(footprint "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "b23adac6-e615-4fb1-bf4f-1747eedb380d")
-		(at 95.85 84.95)
+		(at 95.6 84.95)
 		(descr "JST PH series connector, B4B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J7"
@@ -10612,13 +10612,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "e53152d0-6c24-4e80-a599-3879dadce117")
-		(at 98.015 74.3775 -90)
+		(at 97 75.1 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 0 -1.65 90)
+			(at 0.25 -1.65 0)
 			(layer "F.SilkS")
-			(uuid "1b0a4305-6cdf-4d4c-92c9-ff35a413fa6e")
+			(uuid "ef80c2ed-5848-4930-a623-3989db654ebc")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -10627,9 +10627,9 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 0 1.65 90)
+			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "8201bf54-2057-4b2f-9e13-2238a680f266")
+			(uuid "fa0dfe1e-9936-44fb-a54a-68c2bae7063b")
 			(effects
 				(font
 					(size 1 1)
@@ -10638,10 +10638,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "504063cd-2b4e-42a6-a71a-9b567b8e75eb")
+			(uuid "9911f7b6-2600-4f60-8bcd-918675a10d0d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10649,10 +10649,10 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d5a831e4-a96f-4170-ba04-928b1cc487d5")
+			(uuid "dc15260d-bd58-41fe-ae9c-14403602abfe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10660,7 +10660,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "dc55532a-c5d0-4815-8ed3-47677c707866")
@@ -10726,7 +10726,7 @@
 			(uuid "a064306e-0eef-4964-b186-20dfcfb25da5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "21a45a7e-2c4f-4f46-b618-9d219519a3af")
 			(effects
@@ -10737,7 +10737,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0 270)
+			(at -0.9125 0 180)
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
@@ -10746,7 +10746,7 @@
 			(uuid "41e77880-9e52-44c1-9fc2-6f5016964890")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0 270)
+			(at 0.9125 0 180)
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
@@ -10770,7 +10770,7 @@
 	(footprint "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "e63e2c47-07f5-4ded-9b3b-724b2fa397fc")
-		(at 95.85 91.5)
+		(at 95.6 91.5)
 		(descr "JST PH series connector, B4B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J8"
