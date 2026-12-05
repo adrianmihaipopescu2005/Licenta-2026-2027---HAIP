@@ -7467,7 +7467,7 @@
 		)
 		(uuid "7f3690a1-bb13-4707-a4a9-80976de768f1")
 	)
-	(label "SOLAR_IN"
+	(label "DC_IN"
 		(at 40.64 165.1 180)
 		(effects
 			(font
@@ -10957,7 +10957,7 @@
 				)
 			)
 		)
-		(property "Value" "SOLAR"
+		(property "Value" "DC_IN"
 			(at 29.718 170.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11736,7 +11736,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "261"
+		(property "Value" "178"
 			(at 117.856 187.452 0)
 			(show_name no)
 			(do_not_autoplace no)
