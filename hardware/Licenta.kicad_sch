@@ -8646,8 +8646,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 24.13 196.85 0)
-		(mirror x)
+		(at 24.13 194.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
