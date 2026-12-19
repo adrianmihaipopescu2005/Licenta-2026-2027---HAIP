@@ -653,7 +653,7 @@
       "step": "",
       "vrml": ""
     },
-    "page_layout_descr_file": ""
+    "page_layout_descr_file": "HAIP PCB"
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -785,7 +785,7 @@
         "uuid": "1822610f-67fe-483f-b10e-06bd94a58513"
       }
     ],
-    "used_designators": "J1-9,C_SYS1-2,L1-2,RT2,R1-7,H1-4,C_BTST1,U1-10,C1-7,Q1-2,#PWR1-40,C_OUT1-3,Y1,TH1,C_VBUS1-2,#FLG1-3",
+    "used_designators": "J1-9,C_SYS1-2,L1-2,RT2,R1-7,H1-4,C_BTST1,U1-10,C1-7,Y1,C_OUT1-3,#PWR1-40,Q1-2,TH1,C_VBUS1-2,#FLG1-3",
     "variants": []
   },
   "sheets": [
