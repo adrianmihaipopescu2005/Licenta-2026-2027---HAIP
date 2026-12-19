@@ -15,36 +15,19 @@ HAIP tries to fill that gap with a thermal camera and a small neural network run
 
 ## Objectives
 
-| # | Objective | How I'll know it's done |
+| # | Objective | Done when |
 |---|---|---|
-| O1 | A custom Raspberry Pi 4 HAT that powers and connects everything from a battery | Board V1.2 built, 5 V rail within 4.96–5.24 V, every sensor answers on its bus |
-| O2 | A CNN that classifies Lepton frames on the Pi | F1 ≥ 0.80 on the convective class on held-out days; under 100 ms per frame on the Pi 4 CPU |
-| O3 | Event-driven alerts over LoRa | ≥ 90 % of packets received over a full test; alert reaches the ground within 10 s of the decision |
-| O4 | Electronics survive the flight | Inside of the box stays between 0 and 40 °C for a 5 h mission (climatic chamber, then flight) |
-| O5 | Ground mode works for days without me touching it | ≥ 7 days continuous run, false alarms per day counted |
+| O1 | A custom Raspberry Pi 4 HAT that powers and connects everything from a battery | The board is built and every part works |
+| O2 | A CNN that classifies Lepton frames on the Pi | Accuracy and speed are measured on test data |
+| O3 | Alerts over LoRa | Packets are received on the ground during tests and the flight |
+| O4 | The electronics survive the flight | The box stays within the parts' temperature range in the chamber and in flight |
+| O5 | Ground mode runs on its own for days | Uptime and false alarms are measured |
 
-The targets are my starting values; I'll adjust them with the coordinator after the first measurements. Details of every test are in [evaluare.md](evaluare.md).
+The exact targets will be set later, after the first measurements. The tests are described in [evaluare.md](evaluare.md).
 
 Deliverables: the KiCad project and fabrication files, the software in `src/`, the trained model and the dataset I collect, test logs and graphs in `results/`, the flight data, and the thesis.
 
 ## Architecture
-
-```mermaid
-flowchart LR
-    subgraph Payload["Payload (Raspberry Pi 4 + HAIP HAT)"]
-        L[FLIR Lepton 3.5<br/>160×120 thermal] -- SPI --> P[Pre-processing]
-        P --> C[CNN<br/>TFLite int8]
-        S[BME280 · MS5611 · MLX90614] -- I²C --> F
-        G[SAM-M8Q GPS] -- UART --> F
-        C --> F[Fusion score]
-        F -- score > threshold --> A[Alert]
-        F --> T[Telemetry<br/>position, altitude, state]
-        A --> R[RFM95W LoRa<br/>869.5 MHz]
-        T --> R
-        F --> SD[(SD card log)]
-    end
-    R -. LoRa .-> GS[Ground station<br/>LoRa receiver + laptop]
-```
 
 How it works:
 
